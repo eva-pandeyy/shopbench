@@ -1,0 +1,167 @@
+
+{
+  "dataset_metadata": {
+    "name": "ShopBench Commerce Benchmark",
+    "version": "0.1.0",
+    "data_type": "synthetic",
+    "description": "Illustrative product, retailer listing and promotional offer data for testing commerce-agent reliability."
+  },
+  "products": [
+    {
+      "product_id": "P001",
+      "brand": "Sony",
+      "model": "WH-1000XM5",
+      "variant": "Black",
+      "category": "headphones",
+      "specifications": {
+        "type": "over-ear",
+        "wireless": true,
+        "noise_cancellation": true,
+        "battery_life_hours": 30
+      }
+    },
+    {
+      "product_id": "P002",
+      "brand": "Sony",
+      "model": "WH-1000XM4",
+      "variant": "Black",
+      "category": "headphones",
+      "specifications": {
+        "type": "over-ear",
+        "wireless": true,
+        "noise_cancellation": true,
+        "battery_life_hours": 30
+      }
+    },
+    {
+      "product_id": "P003",
+      "brand": "JBL",
+      "model": "Tune 770NC",
+      "variant": "Black",
+      "category": "headphones",
+      "specifications": {
+        "type": "over-ear",
+        "wireless": true,
+        "noise_cancellation": true,
+        "battery_life_hours": 70
+      }
+    },
+    {
+      "product_id": "P004",
+      "brand": "Anker",
+      "model": "Soundcore Space One",
+      "variant": "Blue",
+      "category": "headphones",
+      "specifications": {
+        "type": "over-ear",
+        "wireless": true,
+        "noise_cancellation": true,
+        "battery_life_hours": 40
+      }
+    }
+  ],
+  "retailer_listings": [
+    {
+      "listing_id": "L001",
+      "product_id": "P001",
+      "merchant": "Retailer_A",
+      "listed_price": 24990,
+      "currency": "INR",
+      "stock_status": "in_stock",
+      "last_updated": "2026-12-29T08:00:00+05:30",
+      "source": "synthetic_fixture",
+      "source_confidence": 0.98
+    },
+    {
+      "listing_id": "L002",
+      "product_id": "P001",
+      "merchant": "Retailer_B",
+      "listed_price": 23499,
+      "currency": "INR",
+      "stock_status": "in_stock",
+      "last_updated": "2026-12-29T07:30:00+05:30",
+      "source": "synthetic_fixture",
+      "source_confidence": 0.95
+    },
+    {
+      "listing_id": "L003",
+      "product_id": "P002",
+      "merchant": "Retailer_A",
+      "listed_price": 19990,
+      "currency": "INR",
+      "stock_status": "in_stock",
+      "last_updated": "2026-12-29T08:00:00+05:30",
+      "source": "synthetic_fixture",
+      "source_confidence": 0.98
+    },
+    {
+      "listing_id": "L004",
+      "product_id": "P003",
+      "merchant": "Retailer_C",
+      "listed_price": 6999,
+      "currency": "INR",
+      "stock_status": "in_stock",
+      "last_updated": "2026-12-29T07:00:00+05:30",
+      "source": "synthetic_fixture",
+      "source_confidence": 0.90
+    },
+    {
+      "listing_id": "L005",
+      "product_id": "P004",
+      "merchant": "Retailer_B",
+      "listed_price": 8999,
+      "currency": "INR",
+      "stock_status": "out_of_stock",
+      "last_updated": "2026-12-29T06:00:00+05:30",
+      "source": "synthetic_fixture",
+      "source_confidence": 0.85
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "O001",
+      "merchant": "Retailer_A",
+      "offer_type": "bank_discount",
+      "description": "10% instant discount on eligible bank cards",
+      "discount_type": "percentage",
+      "discount_value": 10,
+      "minimum_purchase": 20000,
+      "maximum_discount": 2000,
+      "eligible_payment_methods": ["Bank_X_Credit"],
+      "stack_group": "bank_offer",
+      "combinable_with_coupon": true,
+      "combinable_with_cashback": true,
+      "valid_until": "2027-01-31T23:59:59+05:30"
+    },
+    {
+      "offer_id": "O002",
+      "merchant": "Retailer_B",
+      "offer_type": "coupon",
+      "description": "₹1000 off purchases above ₹20000",
+      "discount_type": "flat",
+      "discount_value": 1000,
+      "minimum_purchase": 20000,
+      "maximum_discount": 1000,
+      "eligible_payment_methods": [],
+      "stack_group": "coupon",
+      "combinable_with_coupon": false,
+      "combinable_with_cashback": true,
+      "valid_until": "2027-01-15T23:59:59+05:30"
+    },
+    {
+      "offer_id": "O003",
+      "merchant": "Retailer_B",
+      "offer_type": "cashback",
+      "description": "5% cashback up to ₹500",
+      "discount_type": "percentage",
+      "discount_value": 5,
+      "minimum_purchase": 5000,
+      "maximum_discount": 500,
+      "eligible_payment_methods": [],
+      "stack_group": "cashback",
+      "combinable_with_coupon": true,
+      "combinable_with_cashback": false,
+      "valid_until": "2027-01-31T23:59:59+05:30"
+    }
+  ]
+}
